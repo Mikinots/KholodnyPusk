@@ -10,7 +10,7 @@ echo Собираю игру, это займёт несколько секун�
 copy /b /y game\part1+game\part2+game\part3 KholodnyPusk.exe >nul
 set SIZE=0
 for %%F in (KholodnyPusk.exe) do set SIZE=%%~zF
-if not "%SIZE%"=="297519016" (
+if not "%SIZE%"=="297530656" (
   echo Файл собрался не полностью. Проверьте место на диске, закройте игру и скачайте архив заново.
   pause
   exit /b 1
